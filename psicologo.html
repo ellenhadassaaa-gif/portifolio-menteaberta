@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fale com um Psicólogo - Mente Aberta</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .form-section, .chat-section {
+      max-width: 700px;
+      margin: 2rem auto;
+      padding: 1.5rem;
+      background: #e9f4ff;
+      border-radius: 12px;
+    }
+
+    .chat-box {
+      height: 300px;
+      overflow-y: auto;
+      background: white;
+      padding: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+
+    .chat-message {
+      margin-bottom: 0.8rem;
+    }
+
+    .chat-message strong {
+      color: #005f99;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .btn-primary {
+      padding: 0.5rem 1rem;
+      background: #3399ff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <h1 class="logo">🧠 Mente Aberta</h1>
+    <nav class="menu">
+      <a href="index.html">Início</a>
+      <a href="plataforma.html">Plataforma</a>
+      <a href="conteudos.html">Conteúdos</a>
+    </nav>
+  </header>
+
+  <!-- Formulário Inicial -->
+  <section class="form-section" id="form-section">
+    <h2>Converse com alguém</h2>
+    <p>Preencha seus dados para acessar o espaço de conversa.</p>
+    <form id="userForm">
+      <label>Nome:</label><br>
+      <input type="text" id="username" required><br><br>
+
+      <label>Tema de interesse:</label><br>
+      <input type="text" id="topic" required><br><br>
+
+      <button type="submit" class="btn-primary">Entrar no chat</button>
+    </form>
+  </section>
+
+  <!-- Chat -->
+  <section class="chat-section hidden" id="chat-section">
+    <h2>Espaço de Conversa</h2>
+    <div id="chatBox" class="chat-box"></div>
+
+    <form id="chatForm">
+      <input type="text" id="chatInput" placeholder="Digite sua mensagem..." required style="width: 80%;">
+      <button type="submit" class="btn-primary">Enviar</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    © 2025 Mente Aberta. Todos os direitos reservados.
+  </footer>
+
+  <script>
+    const formSection = document.getElementById('form-section');
+    const chatSection = document.getElementById('chat-section');
+    const chatBox = document.getElementById('chatBox');
+    const chatForm = document.getElementById('chatForm');
+    const chatInput = document.getElementById('chatInput');
+    let username = '';
+
+    document.getElementById('userForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      username = document.getElementById('username').value.trim();
+      if (username) {
+        formSection.classList.add('hidden');
+        chatSection.classList.remove('hidden');
+        addMessage("Sistema", `Olá ${username}, bem-vindo ao chat da Mente Aberta!`);
+      }
+    });
+
+    chatForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const msg = chatInput.value.trim();
+      if (msg) {
+        addMessage(username, msg);
+        chatInput.value = '';
+      }
+    });
+
+    function addMessage(user, message) {
+      const div = document.createElement('div');
+      div.classList.add('chat-message');
+      div.innerHTML = `<strong>${user}:</strong> ${message}`;
+      chatBox.appendChild(div);
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+  </script>
+
+</body>
+</html>

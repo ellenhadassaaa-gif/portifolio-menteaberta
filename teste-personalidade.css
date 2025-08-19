@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #e9f3fb;
+    color: #2d3a4a;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #ffffff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 1.5rem;
+    color: #0077cc;
+}
+
+.menu a {
+    margin-left: 1.5rem;
+    text-decoration: none;
+    color: #2d3a4a;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: #0077cc;
+}
+
+/* Conteúdo principal */
+.content-section {
+    flex-grow: 1;
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.content-section h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #005fa3;
+    margin-bottom: 1rem;
+}
+
+.content-section p {
+    font-size: 1.1rem;
+    color: #3b4a63;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.content-section h3 {
+    color: #0077cc;
+    font-size: 1.3rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.8rem;
+}
+
+/* Formulário */
+form#personalidade-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.opcao {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.8rem;
+}
+
+.opcao input[type="radio"] {
+    margin-right: 0.7rem;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+.opcao label {
+    font-size: 1.05rem;
+    color: #2d3a4a;
+    cursor: pointer;
+}
+
+/* Botão de enviar */
+form#personalidade-form button {
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1.5rem;
+    align-self: center;
+    transition: background 0.3s;
+}
+
+form#personalidade-form button:hover {
+    background-color: #005fa3;
+}
+
+/* Resultado */
+#resultado {
+    margin-top: 2rem;
+    padding: 1rem;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #005fa3;
+    background: #e0f0ff;
+    border-radius: 10px;
+}
+
+/* Footer */
+.footer {
+    background: white;
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #777;
+    margin-top: auto;
+    box-shadow: 0 -1px 6px rgba(0,0,0,0.05);
+}

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teste de Personalidade - Mente Aberta</title>
+  <link rel="stylesheet" href="teste-personalidade.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">🧠 Mente Aberta</h1>
+    <nav class="menu">
+      <a href="index.html">Início</a>
+      <a href="conteudos.html">Conteúdos</a>
+      <a href="plataforma.html">Plataforma</a>
+    </nav>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main class="content-section">
+    <h1>Teste de Personalidade</h1>
+    <p>Responda às perguntas abaixo para descobrir insights sobre sua personalidade.</p>
+
+    <form id="personalidade-form">
+      <!-- Pergunta 1 -->
+      <h3>1. Como você reage em situações novas?</h3>
+      <div class="opcao">
+        <input type="radio" id="q1a" name="q1" value="A">
+        <label for="q1a">Animado e curioso</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q1b" name="q1" value="B">
+        <label for="q1b">Tenso e cauteloso</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q1c" name="q1" value="C">
+        <label for="q1c">Neutro</label>
+      </div>
+
+      <!-- Pergunta 2 -->
+      <h3>2. Quando está com amigos, você...</h3>
+      <div class="opcao">
+        <input type="radio" id="q2a" name="q2" value="A">
+        <label for="q2a">Gosta de liderar a conversa</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q2b" name="q2" value="B">
+        <label for="q2b">Prefere ouvir</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q2c" name="q2" value="C">
+        <label for="q2c">Fica neutro</label>
+      </div>
+
+      <!-- Pergunta 3 -->
+      <h3>3. Como você lida com pressão no trabalho ou estudos?</h3>
+      <div class="opcao">
+        <input type="radio" id="q3a" name="q3" value="A">
+        <label for="q3a">Enfrento com energia e foco</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q3b" name="q3" value="B">
+        <label for="q3b">Fico ansioso e tenso</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q3c" name="q3" value="C">
+        <label for="q3c">Procuro manter calma e equilíbrio</label>
+      </div>
+
+      <!-- Pergunta 4 -->
+      <h3>4. Qual é sua forma preferida de passar o tempo livre?</h3>
+      <div class="opcao">
+        <input type="radio" id="q4a" name="q4" value="A">
+        <label for="q4a">Sair e socializar</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q4b" name="q4" value="B">
+        <label for="q4b">Ficar sozinho, refletindo</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q4c" name="q4" value="C">
+        <label for="q4c">Um pouco de ambos</label>
+      </div>
+
+      <!-- Pergunta 5 -->
+      <h3>5. Como você reage a mudanças inesperadas?</h3>
+      <div class="opcao">
+        <input type="radio" id="q5a" name="q5" value="A">
+        <label for="q5a">Aceito facilmente e adapto</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q5b" name="q5" value="B">
+        <label for="q5b">Fico nervoso ou preocupado</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q5c" name="q5" value="C">
+        <label for="q5c">Analiso antes de agir</label>
+      </div>
+
+      <!-- Pergunta 6 -->
+      <h3>6. Você gosta de planejar ou improvisar?</h3>
+      <div class="opcao">
+        <input type="radio" id="q6a" name="q6" value="A">
+        <label for="q6a">Improviso é mais divertido</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q6b" name="q6" value="B">
+        <label for="q6b">Prefiro planejamento</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q6c" name="q6" value="C">
+        <label for="q6c">Depende da situação</label>
+      </div>
+
+      <!-- Pergunta 7 -->
+      <h3>7. Como você reage a críticas?</h3>
+      <div class="opcao">
+        <input type="radio" id="q7a" name="q7" value="A">
+        <label for="q7a">Aceito e aprendo</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q7b" name="q7" value="B">
+        <label for="q7b">Fico chateado ou defensivo</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q7c" name="q7" value="C">
+        <label for="q7c">Analiso antes de reagir</label>
+      </div>
+
+      <!-- Pergunta 8 -->
+      <h3>8. Como você lida com conflitos?</h3>
+      <div class="opcao">
+        <input type="radio" id="q8a" name="q8" value="A">
+        <label for="q8a">Enfrento diretamente</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q8b" name="q8" value="B">
+        <label for="q8b">Evito ao máximo</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q8c" name="q8" value="C">
+        <label for="q8c">Busco soluções equilibradas</label>
+      </div>
+
+      <!-- Pergunta 9 -->
+      <h3>9. Como você se sente em grupos grandes?</h3>
+      <div class="opcao">
+        <input type="radio" id="q9a" name="q9" value="A">
+        <label for="q9a">Animado e participativo</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q9b" name="q9" value="B">
+        <label for="q9b">Introvertido e observador</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q9c" name="q9" value="C">
+        <label for="q9c">Depende do grupo</label>
+      </div>
+
+      <!-- Pergunta 10 -->
+      <h3>10. Como você toma decisões importantes?</h3>
+      <div class="opcao">
+        <input type="radio" id="q10a" name="q10" value="A">
+        <label for="q10a">Confiante e rápido</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q10b" name="q10" value="B">
+        <label for="q10b">Preciso pensar muito antes</label>
+      </div>
+      <div class="opcao">
+        <input type="radio" id="q10c" name="q10" value="C">
+        <label for="q10c">Consulto opiniões antes de decidir</label>
+      </div>
+
+      <button type="button" onclick="calcularPersonalidade()">Ver resultado</button>
+    </form>
+
+    <div id="resultado"></div>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    &copy; 2025 Mente Aberta. Todos os direitos reservados.
+  </footer>
+
+  <script>
+    function calcularPersonalidade() {
+      const respostas = document.forms['personalidade-form'];
+      const score = {A:0, B:0, C:0};
+
+      for (let i = 0; i < respostas.length; i++) {
+        if (respostas[i].checked) {
+          score[respostas[i].value]++;
+        }
+      }
+
+      let resultado = "";
+      if (score.A >= score.B && score.A >= score.C) {
+        resultado = "Você tem uma personalidade extrovertida e curiosa!";
+      } else if (score.B >= score.A && score.B >= score.C) {
+        resultado = "Você é mais cauteloso(a) e reflexivo(a).";
+      } else {
+        resultado = "Você é equilibrado(a) e adaptável em diferentes situações.";
+      }
+
+      document.getElementById('resultado').innerText = resultado;
+    }
+  </script>
+
+</body>
+</html>
