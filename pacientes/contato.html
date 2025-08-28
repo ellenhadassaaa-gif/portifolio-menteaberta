@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - Mente Aberta</title>
+  <link rel="stylesheet" href="contato.css">
+</head>
+<body>
+  <header>
+    <h1>Contato - Mente Aberta</h1>
+    <p>Entre em contato com nossa equipe para dúvidas, sugestões ou suporte</p>
+  </header>
+
+  <main class="conteudo">
+    <section class="equipe-contato">
+      <h2>Nossa Equipe</h2>
+
+      <div class="membros">
+        <div class="membro-card">
+          <h3>Ellen Samara</h3>
+          <p>Email: ellen@email.com</p>
+          <p>Instagram: <a href="https://instagram.com/ellen" target="_blank">@lihsantos7_</a></p>
+        </div>
+
+        <div class="membro-card">
+          <h3>Hellen Vitoria</h3>
+          <p>Email: hellen@email.com</p>
+          <p>Instagram: <a href="https://instagram.com/hellen" target="_blank">@hellen</a></p>
+        </div>
+
+        <div class="membro-card">
+          <h3>Uzum</h3>
+          <p>Email: uzum@email.com</p>
+          <p>Instagram: <a href="https://instagram.com/uzum" target="_blank">@uzum</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="form-contato">
+      <h2>Envie uma mensagem</h2>
+      <p>Se preferir, você pode nos enviar uma mensagem diretamente pelo formulário abaixo:</p>
+      <form id="formContato">
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu email" required>
+        <textarea placeholder="Sua mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Mente Aberta © 2025</p>
+    <a href="index.html">⬅ Voltar para a página inicial</a>
+  </footer>
+
+  <script>
+    const formContato = document.getElementById("formContato");
+    formContato.addEventListener("submit", (e) => {
+      e.preventDefault();
+      alert("Mensagem enviada com sucesso! Entraremos em contato em breve.");
+      formContato.reset();
+    });
+  </script>
+</body>
+</html>

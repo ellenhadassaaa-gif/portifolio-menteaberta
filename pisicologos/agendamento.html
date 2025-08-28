@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agendamentos - Psicólogo</title>
+  <link rel="stylesheet" href="agendamento.css">
+</head>
+<body>
+  <header>
+    <h1>Agendamentos</h1>
+    <p>Gerencie suas consultas, horários e faça suas anotações</p>
+  </header>
+
+  <main class="conteudo">
+    <!-- Seção do calendário -->
+    <section class="calendario">
+      <h3>Escolha a Data</h3>
+      <input type="date" id="dataConsulta">
+    </section>
+
+    <!-- Seção de horários -->
+    <section class="horarios">
+      <h3>Escolha o Horário</h3>
+      <select id="horarioConsulta">
+        <option value="">Selecione um horário</option>
+        <option value="09:00">09:00</option>
+        <option value="10:00">10:00</option>
+        <option value="11:00">11:00</option>
+        <option value="13:00">13:00</option>
+        <option value="14:00">14:00</option>
+        <option value="15:00">15:00</option>
+        <option value="16:00">16:00</option>
+      </select>
+    </section>
+
+    <!-- Botão de agendar -->
+    <section class="confirmacao">
+      <button id="agendarBtn">Agendar Consulta</button>
+      <div id="mensagem"></div>
+    </section>
+
+    <!-- Bloco de notas -->
+    <section class="notas">
+      <h3>Bloco de Notas</h3>
+      <textarea id="blocoNotas" placeholder="Escreva suas anotações aqui..."></textarea>
+      <button id="salvarNotasBtn">Salvar Notas</button>
+      <div id="mensagemNotas"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Mente Aberta © 2025</p>
+    <a href="index-pisicologo.html">⬅ Voltar para a página do psicólogo</a>
+  </footer>
+
+  <script>
+    // Agendar consultas
+    const agendarBtn = document.getElementById('agendarBtn');
+    const dataInput = document.getElementById('dataConsulta');
+    const horarioSelect = document.getElementById('horarioConsulta');
+    const mensagem = document.getElementById('mensagem');
+
+    agendarBtn.addEventListener('click', () => {
+      const data = dataInput.value;
+      const horario = horarioSelect.value;
+
+      if (!data || !horario) {
+        mensagem.textContent = "Por favor, selecione a data e o horário.";
+        mensagem.style.color = "red";
+        return;
+      }
+
+      mensagem.textContent = `Consulta agendada para ${data} às ${horario}.`;
+      mensagem.style.color = "green";
+
+      // Limpar seleção
+      dataInput.value = '';
+      horarioSelect.value = '';
+    });
+
+    // Bloco de notas
+    const salvarNotasBtn = document.getElementById('salvarNotasBtn');
+    const blocoNotas = document.getElementById('blocoNotas');
+    const mensagemNotas = document.getElementById('mensagemNotas');
+
+    // Carregar notas do localStorage
+    if(localStorage.getItem('notasPsicologo')){
+      blocoNotas.value = localStorage.getItem('notasPsicologo');
+    }
+
+    salvarNotasBtn.addEventListener('click', () => {
+      const texto = blocoNotas.value.trim();
+      if(texto === ""){
+        mensagemNotas.textContent = "Digite algo antes de salvar.";
+        mensagemNotas.style.color = "red";
+        return;
+      }
+
+      localStorage.setItem('notasPsicologo', texto);
+      mensagemNotas.textContent = "Notas salvas com sucesso!";
+      mensagemNotas.style.color = "green";
+    });
+  </script>
+</body>
+</html>

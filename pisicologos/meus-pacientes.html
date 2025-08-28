@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meus Pacientes - Psicólogo</title>
+  <link rel="stylesheet" href="meus-pacientes.css">
+</head>
+<body>
+
+  <header>
+    <h1>Meus Pacientes</h1>
+    <p>Acompanhe informações e histórico de seus pacientes</p>
+  </header>
+
+  <main class="conteudo">
+    <section class="lista-pacientes" id="listaPacientes">
+      <!-- Lista de pacientes será preenchida via JavaScript -->
+    </section>
+  </main>
+
+  <footer>
+    <p>Mente Aberta © 2025</p>
+    <a href="index-pisicologo.html">⬅ Voltar para página do psicólogo</a>
+  </footer>
+
+  <script>
+    // Exemplo de dados iniciais (localStorage)
+    if(!localStorage.getItem("usuarios")) {
+      localStorage.setItem("usuarios", JSON.stringify({
+        pacientes: [
+          { nome: "João Silva", email: "joao@email.com", idade: 28, sexo: "Masculino", historico: "Primeira sessão realizada em 12/08/2025" },
+          { nome: "Maria Oliveira", email: "maria@email.com", idade: 25, sexo: "Feminino", historico: "Segunda sessão realizada em 15/08/2025" }
+        ]
+      }));
+    }
+
+    const usuarios = JSON.parse(localStorage.getItem("usuarios"));
+    const listaPacientes = document.getElementById("listaPacientes");
+
+    function renderPacientes() {
+      listaPacientes.innerHTML = '';
+      usuarios.pacientes.forEach((paciente, index) => {
+        const card = document.createElement('div');
+        card.className = 'paciente-card';
+        card.innerHTML = `
+          <h3>${paciente.nome}</h3>
+          <p><strong>Email:</strong> ${paciente.email}</p>
+          <p><strong>Idade:</strong> ${paciente.idade}</p>
+          <p><strong>Sexo:</strong> ${paciente.sexo}</p>
+          <p><strong>Histórico:</strong> ${paciente.historico}</p>
+        `;
+        listaPacientes.appendChild(card);
+      });
+    }
+
+    renderPacientes();
+  </script>
+
+</body>
+</html>

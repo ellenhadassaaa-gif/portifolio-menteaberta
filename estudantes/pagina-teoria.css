@@ -1,0 +1,80 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f7fb;
+    color: #2d3a4a;
+    line-height: 1.6;
+  }
+  
+  /* Cabeçalho */
+  header {
+    background: #27ae60;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+  
+  header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  header p {
+    font-size: 1.1rem;
+  }
+  
+  /* Conteúdo principal */
+  .conteudo {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+  
+  .teoria {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+    transition: transform 0.2s;
+  }
+  
+  .teoria:hover {
+    transform: translateY(-5px);
+  }
+  
+  .teoria h2 {
+    color: #27ae60;
+    margin-bottom: 0.5rem;
+  }
+  
+  .teoria p {
+    font-size: 1rem;
+  }
+  
+  /* Rodapé */
+  footer {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    background: #dbe2ef;
+  }
+  
+  footer a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    color: #27ae60;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  footer a:hover {
+    text-decoration: underline;
+  }
+  

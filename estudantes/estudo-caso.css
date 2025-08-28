@@ -1,0 +1,113 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f9fbfd;
+    color: #2d3a4a;
+    line-height: 1.6;
+  }
+  
+  /* Cabeçalho */
+  header {
+    background:  #a80359;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+  
+  header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  header p {
+    font-size: 1.1rem;
+  }
+  
+  /* Conteúdo */
+  .conteudo {
+    max-width: 850px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+  
+  .caso {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+    transition: transform 0.2s;
+  }
+  
+  .caso:hover {
+    transform: translateY(-5px);
+  }
+  
+  .caso h2 {
+    color:  #a80359;
+    margin-bottom: 0.5rem;
+  }
+  
+  .caso p {
+    font-size: 1rem;
+  }
+  
+  /* Rodapé */
+  footer {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    background: #dbe2ef;
+  }
+  
+  footer a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    color:  #a80359;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  footer a:hover {
+    text-decoration: underline;
+  }
+
+  details {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+  }
+  
+  details:hover {
+    transform: translateY(-3px);
+  }
+  
+  summary {
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none; /* remove marcador padrão */
+    color:  #a80359;
+    font-size: 1rem;
+  }
+  
+  summary::marker {
+    content: ""; /* remove marcador padrão */
+  }
+  
+  details[open] summary {
+    color: #2c3e50; /* muda cor quando aberto */
+  }
+  
+  details p {
+    margin-top: 0.5rem;
+    color:  #a80359;
+  }

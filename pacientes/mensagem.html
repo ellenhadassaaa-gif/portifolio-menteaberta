@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mensagens - Paciente</title>
+  <link rel="stylesheet" href="mensagem.css">
+</head>
+<body>
+  <header>
+    <h1>Mensagens</h1>
+    <p>Converse com os psicólogos disponíveis</p>
+  </header>
+
+  <main class="conteudo">
+    <!-- Barra de pesquisa -->
+    <div class="pesquisa-container">
+      <input type="text" id="pesquisaPsicologo" placeholder="Pesquisar psicólogo pelo nome...">
+    </div>
+
+    <section class="lista-psicologos" id="listaPsicologos">
+      <!-- Psicólogos serão inseridos via JavaScript -->
+    </section>
+
+    <section class="chat" id="chatContainer" style="display:none;">
+      <h3>Chat com <span id="nomePsicologo"></span></h3>
+      <div id="mensagens" class="mensagens"></div>
+      <textarea id="msgInput" placeholder="Escreva sua mensagem..."></textarea>
+      <button id="enviarMsgBtn">Enviar</button>
+      <button id="fecharChatBtn">Fechar Chat</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Mente Aberta © 2025</p>
+    <a href="index.html">⬅ Voltar para a página inicial</a>
+  </footer>
+
+  <script>
+    // Inicialização de exemplo (só se ainda não existir)
+    if(!localStorage.getItem("usuarios")) {
+      localStorage.setItem("usuarios", JSON.stringify({
+        pacientes: [
+          { nome: "João Silva", email: "joao@email.com", mensagens: [] }
+        ],
+        psicologos: [
+          { nome: "Dra. Ana", email: "ana@email.com", mensagens: [] }
+        ]
+      }));
+    }
+
+    const usuarios = JSON.parse(localStorage.getItem("usuarios"));
+    const listaPsicologos = document.getElementById("listaPsicologos");
+    const chatContainer = document.getElementById("chatContainer");
+    const nomePsicologoSpan = document.getElementById("nomePsicologo");
+    const mensagensDiv = document.getElementById("mensagens");
+    const msgInput = document.getElementById("msgInput");
+    const enviarMsgBtn = document.getElementById("enviarMsgBtn");
+    const fecharChatBtn = document.getElementById("fecharChatBtn");
+    const pesquisaInput = document.getElementById("pesquisaPsicologo");
+
+    let psicologoSelecionado = null;
+
+    // Renderizar lista de psicólogos
+    function renderPsicologos() {
+      listaPsicologos.innerHTML = '';
+      usuarios.psicologos.forEach((psicologo, index) => {
+        const card = document.createElement('div');
+        card.className = 'psicologo-card';
+        card.innerHTML = `
+          <h3>${psicologo.nome}</h3>
+          <p>Email: ${psicologo.email}</p>
+          <button data-index="${index}" class="abrirChatBtn">Abrir Chat</button>
+        `;
+        listaPsicologos.appendChild(card);
+      });
+
+      // Evento para abrir chat
+      document.querySelectorAll('.abrirChatBtn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          psicologoSelecionado = e.target.dataset.index;
+          abrirChat(psicologoSelecionado);
+        });
+      });
+    }
+
+    // Abrir chat
+    function abrirChat(index) {
+      psicologoSelecionado = index;
+      const psicologo = usuarios.psicologos[index];
+      nomePsicologoSpan.textContent = psicologo.nome;
+      chatContainer.style.display = 'block';
+      renderMensagens();
+    }
+
+    // Renderizar mensagens
+    function renderMensagens() {
+      mensagensDiv.innerHTML = '';
+      const psicologo = usuarios.psicologos[psicologoSelecionado];
+      psicologo.mensagens.forEach(msg => {
+        const div = document.createElement('div');
+        div.className = msg.de === "paciente" ? "msg-paciente" : "msg-psicologo";
+        div.textContent = msg.texto;
+        mensagensDiv.appendChild(div);
+      });
+      mensagensDiv.scrollTop = mensagensDiv.scrollHeight;
+    }
+
+    // Enviar mensagem
+    enviarMsgBtn.addEventListener('click', () => {
+      const texto = msgInput.value.trim();
+      if(texto === '') return;
+      usuarios.psicologos[psicologoSelecionado].mensagens.push({ de: "paciente", texto });
+      localStorage.setItem("usuarios", JSON.stringify(usuarios));
+      msgInput.value = '';
+      renderMensagens();
+    });
+
+    // Fechar chat
+    fecharChatBtn.addEventListener('click', () => {
+      chatContainer.style.display = 'none';
+    });
+
+    // Filtrar psicólogos em tempo real
+    pesquisaInput.addEventListener("input", () => {
+      const filtro = pesquisaInput.value.toLowerCase();
+      const cards = document.querySelectorAll(".psicologo-card");
+      cards.forEach(card => {
+        const nome = card.querySelector("h3").textContent.toLowerCase();
+        card.style.display = nome.includes(filtro) ? "block" : "none";
+      });
+    });
+
+    renderPsicologos();
+  </script>
+</body>
+</html>

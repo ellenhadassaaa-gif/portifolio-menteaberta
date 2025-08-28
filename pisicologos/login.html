@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mente Aberta - Login</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <script>
+    function login(tipo) {
+      // salva no navegador o perfil que fez login
+      localStorage.setItem("perfil", tipo);
+      // redireciona para a página principal
+      window.location.href = "index.html";
+    }
+  </script>
+
+  <div class="container">
+
+    <!-- Coluna da esquerda (explicação) -->
+    <div class="left-box">
+      <h2>Você sabe o que é o <span>Mente Aberta?</span></h2>
+      <p>
+        O <strong>Mente Aberta</strong> nasceu para transformar a experiência de cuidado psicológico, 
+        conectando pacientes, psicólogos e estudantes de psicologia com recursos que 
+        simplificam e enriquecem o processo de acolhimento e aprendizado.
+      </p>
+
+      <h3>Benefícios para pacientes:</h3>
+      <ul>
+        <li><strong>Apoio acessível:</strong> acompanhamento psicológico seguro e prático.</li>
+        <li><strong>Conteúdos de bem-estar:</strong> artigos, dicas e orientações para o dia a dia.</li>
+        <li><strong>Organização:</strong> agendamento de sessões e histórico de atendimentos.</li>
+      </ul>
+
+      <h3>Benefícios para psicólogos:</h3>
+      <ul>
+        <li><strong>Gestão fácil:</strong> acesso a agenda, prontuários e relatórios.</li>
+        <li><strong>Conexão:</strong> proximidade com pacientes em um espaço digital confiável.</li>
+      </ul>
+
+      <h3>Benefícios para estudantes:</h3>
+      <ul>
+        <li><strong>Aprendizado prático:</strong> acesso a materiais e supervisões de especialistas.</li>
+        <li><strong>Formação contínua:</strong> conteúdos exclusivos e apoio acadêmico.</li>
+      </ul>
+    </div>
+
+    <!-- Coluna da direita (login) -->
+    <div class="right-box">
+      <div class="logo">
+        <img src="./images/menina com cerebro.png" alt="Logo Mente Aberta">
+      </div>
+      <h2>Olá, novamente!</h2>
+      <p>Já estávamos sentindo sua falta. <br>Escolha abaixo um perfil para acessar:</p>
+
+      <!-- Botões de login -->
+      <button class="btn" onclick="login('paciente')">Sou Paciente</button>
+      <button class="btn" onclick="login('psicologo')">Sou Psicólogo</button>
+      <button class="btn" onclick="login('estudante')">Sou Estudante de Psicologia</button>
+
+      <script>
+        function login(tipo) {
+          if(tipo === 'paciente'){
+            window.location.href = "pacientes/login-paciente.html";
+          } else if(tipo === 'psicologo'){
+            window.location.href = "pisicologos/login-pisicologo.html";
+          } else if(tipo === 'estudante'){
+            window.location.href = "estudantes/login-estudante.html";
+          }
+        }
+      </script>
+
+      <footer>
+        <p>Mente Aberta © 2025</p>
+      </footer>
+    </div>
+
+  </div>
+</body>
+</html>

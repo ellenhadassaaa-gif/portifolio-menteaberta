@@ -3,34 +3,41 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mente Aberta</title>
+  <title>Mente Aberta - Home</title>
   <link rel="stylesheet" href="styles.css" />
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
 </head>
 <body>
-  
+
+  <!-- Verificação de login -->
+  <script>
+    // Se não tiver perfil salvo, volta para login
+    if (!localStorage.getItem("perfil")) {
+      window.location.href = "login.html";
+    }
+  </script>
 
   <header class="navbar">
     <h1 class="logo">🧠 Mente Aberta</h1>
     <nav class="menu">
       <a href="index.html"><i class="fa-solid fa-house"></i> Início</a>
-      <a href="login.html"><i class="fa-solid fa-right-to-bracket"></i> Login</a>
-      <a href="plataforma.html"><i class="fa-solid fa-layer-group"></i> Plataforma</a>
-      <a href="psicologo.html"><i class="fa-solid fa-circle-question"></i> Suporte</a>
+      <a href="quemsomos.html"><i class="fa-solid fa-question"></i> Quem somos</a>
+      <a href="mensagem.html"><i class="fa-solid fa-comment"></i> Fale com um psicólogo</a>
+      <a href="contato.html"><i class="fa-solid fa-circle-question"></i> Fale conosco</a>
     </nav>
   </header>
 
   <section class="hero">
     <div class="hero-text">
-      <h2>Apoio psicológico acessível e humano</h2>
-      <p>Encontre conteúdo sobre saúde mental, converse com especialistas e compartilhe suas experiências em um ambiente seguro.</p>
+      <h2>Bem-vindo ao Mente Aberta!</h2>
+      <p>Apoio psicológico acessível e humano</p>
       <div class="buttons">
-        <a href="plataforma.html" class="btn-primary">Acessar plataforma</a>
-        <a href="psicologo.html" class="btn-link">Falar com um psicólogo</a>
+        <a href="quemsomos.html" class="btn-primary">Saiba mais sobre nós</a>
+        <a href="mensagem.html" class="btn-link">Falar com um psicólogo</a>
       </div>
     </div>
     <div class="hero-img">
-      <img src="https://cdn-icons-png.flaticon.com/512/3062/3062634.png" alt="Ilustração apoio emocional" />
+      <img src="./images/pisicologia.jpg" alt="Ilustração apoio emocional" />
     </div>
   </section>
 
@@ -59,11 +66,9 @@
       </div>
     </div>
 
-      <!-- Botão Saiba Mais -->
-    <div class="btn-saibamais-container" style="text-align:center; margin-top: 20px;">
+    <div class="btn-saibamais-container" style="text-align:center; margin-top: 40px;">
       <a href="conteudos.html" class="btn-primary">Saiba mais</a>
     </div>
-
   </section>
 
   <section class="curiosidades">
@@ -79,7 +84,7 @@
         </ul>
       </div>
       <div class="curiosidades-img">
-        <img src="https://cdn-icons-png.flaticon.com/512/3062/3062634.png" alt="Projeto Mente Aberta" />
+        <img src="./images/image-de-entrada.jpg" alt="Projeto Mente Aberta" />
       </div>
     </div>
   </section>
@@ -87,6 +92,11 @@
   <footer class="footer">
     © 2025 Mente Aberta. Todos os direitos reservados.
   </footer>
+
+  <!-- Script para mostrar usuário logado -->
+  <script>
+    document.getElementById("perfil").textContent = localStorage.getItem("perfil");
+  </script>
 
 </body>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.0/gsap.min.js"></script>

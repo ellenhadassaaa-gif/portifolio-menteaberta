@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Psicólogo</title>
+  <link rel="stylesheet" href="login-pisicologo.css">
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Login Psicólogo</h2>
+    <p>Preencha seus dados para acessar sua conta:</p>
+
+    <form id="formPsicologo">
+      <input type="text" placeholder="Nome" required>
+      <input type="tel" placeholder="Celular" required>
+      <input type="number" placeholder="Idade" required>
+      <select required>
+        <option value="">Sexo</option>
+        <option value="feminino">Feminino</option>
+        <option value="masculino">Masculino</option>
+        <option value="outro">Outro</option>
+      </select>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Senha" required>
+      <button type="submit">Entrar</button>
+    </form>
+
+    <footer>
+      <p>Mente Aberta © 2025</p>
+    </footer>
+  </div>
+
+  <script>
+    const form = document.getElementById("formPsicologo");
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+      // salva perfil no navegador
+      localStorage.setItem("perfil", "psicologo"); 
+      // redireciona para página do psicólogo
+      window.location.href = "index-pisicologo.html";
+    });
+  </script>
+
+</body>
+</html>

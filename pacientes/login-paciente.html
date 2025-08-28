@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Paciente</title>
+  <link rel="stylesheet" href="login-paciente.css">
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Login Paciente</h2>
+    <form id="formPaciente">
+      <input type="text" placeholder="Nome" required>
+      <input type="tel" placeholder="Celular" required>
+      <input type="number" placeholder="Idade" required>
+      <select required>
+        <option value="">Sexo</option>
+        <option value="feminino">Feminino</option>
+        <option value="masculino">Masculino</option>
+        <option value="outro">Outro</option>
+      </select>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Senha" required>
+      <button type="submit">Entrar</button>
+    </form>
+  </div>
+
+  <script>
+    const form = document.getElementById("formPaciente");
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+      // Aqui você poderia validar os dados antes
+      localStorage.setItem("perfil", "paciente"); // salva perfil
+      window.location.href = "index.html"; // redireciona para página do paciente
+    });
+  </script>
+
+</body>
+</html>

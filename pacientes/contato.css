@@ -1,0 +1,160 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f8ff;
+    color: #2d3a4a;
+    line-height: 1.6;
+  }
+  
+  header {
+    background: #0077cc;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+  
+  header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  header p {
+    font-size: 1.1rem;
+  }
+  
+  .conteudo {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+  
+  /* Equipe */
+  .equipe-contato {
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+  
+  .equipe-contato h2 {
+    color: #005fa3;
+    margin-bottom: 1.5rem;
+  }
+  
+  .membros {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+  
+  .membro-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1rem;
+    width: 250px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  
+  .membro-card h3 {
+    color: #0077cc;
+    margin-bottom: 0.5rem;
+  }
+  
+  .membro-card p {
+    margin-bottom: 0.5rem;
+  }
+  
+  .membro-card a {
+    color: #0077cc;
+    text-decoration: none;
+  }
+  
+  .membro-card a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Formulário */
+  .form-contato {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom: 3rem;
+  }
+  
+  .form-contato h2 {
+    color: #005fa3;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+  
+  .form-contato p {
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .form-contato form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+  
+  .form-contato input,
+  .form-contato textarea {
+    padding: 0.8rem 1rem;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    width: 100%;
+  }
+  
+  .form-contato input:focus,
+  .form-contato textarea:focus {
+    border-color: #0077cc;
+    outline: none;
+    box-shadow: 0 0 8px rgba(0,119,204,0.2);
+  }
+  
+  textarea {
+    min-height: 120px;
+    resize: vertical;
+  }
+  
+  button {
+    background-color: #0077cc;
+    color: white;
+    padding: 0.8rem 1rem;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+  }
+  
+  button:hover {
+    background-color: #005fa3;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: #dbe2ef;
+  }
+  
+  footer a {
+    color: #0077cc;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  footer a:hover {
+    text-decoration: underline;
+  }
