@@ -1,0 +1,130 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Corpo */
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #f0f9f6, #dff6ff);
+    color: #2c3e50;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Cabeçalho */
+  .header {
+    background: #27ae60; /* Roxo motivacional */
+    color: white;
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  }
+  
+  .header h1 {
+    font-size: 1.9rem;
+    font-weight: bold;
+  }
+  
+  .header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+  }
+  
+  .header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .header nav a:hover {
+    color: #ffd700;
+  }
+  
+  /* Conteúdo */
+  .conteudo {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    text-align: center;
+  }
+  
+  .conteudo h2 {
+    font-size: 2.2rem;
+    color: #27ae60;
+    margin-bottom: 1rem;
+  }
+  
+  .conteudo p {
+    margin-bottom: 2rem;
+    color: #444;
+    font-size: 1.05rem;
+  }
+  
+  /* Cards */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.8rem;
+  }
+  
+  .card {
+    background: white;
+    padding: 1.8rem;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: left;
+    transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out;
+  }
+  
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+  }
+  
+  .card h3 {
+    color: #27ae60;
+    margin-bottom: 0.8rem;
+  }
+  
+  .card p {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    color: #555;
+  }
+  
+  .card a {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    background: #27ae60;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .card a:hover {
+    background: #016b14;
+  }
+  
+  /* Rodapé */
+  footer {
+    background: #27ae60;
+    color: white;
+    text-align: center;
+    padding: 1.2rem;
+    margin-top: auto;
+    font-size: 0.95rem;
+    box-shadow: 0 -4px 8px rgba(0,0,0,0.15);
+  }

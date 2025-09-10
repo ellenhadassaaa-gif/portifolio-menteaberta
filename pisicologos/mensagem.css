@@ -13,7 +13,7 @@
   }
   
   header {
-    background: #0077cc;
+    background: #6a1b9a;
     color: white;
     text-align: center;
     padding: 2rem 1rem;
@@ -51,7 +51,7 @@
   }
   
   #pesquisaPaciente:focus {
-    border-color: #0077cc;
+    border-color: #e60097;
     outline: none;
   }
   
@@ -70,7 +70,7 @@
   }
   
   .paciente-card h3 {
-    color: #005fa3;
+    color: #e60097;
     margin-bottom: 0.3rem;
   }
   
@@ -80,7 +80,7 @@
   }
   
   button {
-    background-color: #0077cc;
+    background-color:#6a1b9a;
     color: white;
     border: none;
     padding: 0.5rem 1rem;
@@ -90,7 +90,7 @@
   }
   
   button:hover {
-    background-color: #005fa3;
+    background-color:#6a1b9a;
   }
   
   /* Chat */
@@ -103,7 +103,7 @@
   }
   
   .chat h3 {
-    color: #005fa3;
+    color: #e60097;
     margin-bottom: 0.5rem;
   }
   
@@ -127,7 +127,7 @@
   }
   
   .msg-psicologo {
-    background: #0077cc;
+    background: #e60097;
     color: white;
     padding: 0.5rem;
     border-radius: 10px;

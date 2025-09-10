@@ -1,0 +1,112 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  body {
+    background: #e6f2e6;
+    color: #1b3d1b;
+    line-height: 1.6;
+  }
+  
+ /* Header */
+ .header {
+    background: #27ae60; /* Verde mais forte */
+    color: white;
+    padding: 1.2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+  }
+  
+  .header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .header nav a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Container dos quadros */
+  .quadro-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+  }
+  
+  /* Quadros de cada matéria */
+  .quadro {
+    background: #a5d6a7;
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+  }
+  
+  .quadro:hover {
+    transform: translateY(-5px);
+  }
+  
+  .quadro h2 {
+    color: #1b3d1b;
+    margin-bottom: 0.5rem;
+  }
+  
+  .quadro p {
+    margin-bottom: 1rem;
+  }
+  
+  /* Bloco de anotações */
+  textarea {
+    resize: vertical;
+    min-height: 100px;
+    padding: 0.8rem;
+    border-radius: 10px;
+    border: 1px solid #2e7d32;
+    margin-bottom: 1rem;
+    font-family: inherit;
+    font-size: 0.95rem;
+  }
+  
+  /* Métodos de estudo */
+  .metodos h3 {
+    margin-bottom: 0.5rem;
+  }
+  
+  .metodos ul {
+    list-style-type: disc;
+    padding-left: 1.5rem;
+  }
+  
+  .metodos li {
+    margin-bottom: 0.3rem;
+  }
+
+   /* Footer */
+   footer {
+    background: #27ae60;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+  }

@@ -18,7 +18,7 @@ body {
 
 /* Header */
 .header {
-  background: #2d89ef;
+  background: #6a1b9a;
   color: white;
   padding: 15px 20px;
   display: flex;
@@ -85,7 +85,7 @@ body {
 
 .card h3 {
   margin-bottom: 10px;
-  color: #2d89ef;
+  color: #6a1b9a;
 }
 
 .card p {
@@ -96,7 +96,7 @@ body {
 .card a {
   display: inline-block;
   padding: 10px 15px;
-  background: #2d89ef;
+  background: #ff00aa;
   color: white;
   border-radius: 8px;
   text-decoration: none;
@@ -105,7 +105,7 @@ body {
 }
 
 .card a:hover {
-  background: #1b5fab;
+  background: #6a1b9a;
 }
 
 /* Footer */
@@ -123,7 +123,7 @@ footer {
 }
 
 .cards-motivacionais h2 {
-  color: #005fa3;
+  color: #6a1b9a;
   margin-bottom: 1.5rem;
 }
 
@@ -148,7 +148,7 @@ footer {
 }
 
 .cards-motivacionais .card h3 {
-  color: #0077cc;
+  color: #ff00aa;
   margin-bottom: 0.8rem;
 }
 
@@ -159,3 +159,299 @@ footer {
   line-height: 1.5;
 }
 
+/* Fundo roxo */
+.selecao-horarios {
+  background-color: #6a1b9a; /* Roxo */
+  padding: 30px 40px;
+  margin-top: 60px;
+  border-radius: 20px;
+}
+
+/* Bloco branco que engloba tudo */
+.bloco-branco {
+  background: #fff;
+  border-radius: 15px;
+  padding: 40px 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Container interno */
+.container-horarios {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* Texto */
+.texto-horarios {
+  flex: 1 1 400px;
+  color: #333;
+}
+
+.texto-horarios h2 {
+  font-size: 2em;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #ee2fff;
+}
+
+.texto-horarios p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Imagem + ícone */
+.imagem-horarios {
+  flex: 1 1 400px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.imagem-horarios .icone {
+  position: absolute;
+  left: -30px; /* círculo para fora */
+  top: 50%;
+  transform: translateY(-60%);
+  background: #ff00aa;
+  padding: 20px;
+  border-radius: 50%;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.imagem-horarios .icone img {
+  width: 52px;
+  height: 52px;
+  filter: brightness(0) invert(1); /* deixa o ícone branco */
+}
+
+.imagem-horarios img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .container-horarios {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .imagem-horarios {
+    margin-top: 30px;
+  }
+
+  .imagem-horarios .icone {
+    left: 50%;
+    top: -40px;
+    transform: translateX(-50%);
+  }
+}
+
+/* Botão de agendamento */
+.btn-agendar {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 28px;
+  background: #ff00aa;
+  color: #fff;
+  font-size: 1.1em;
+  font-weight: bold;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.btn-agendar:hover {
+  background: #e60097; /* tom mais escuro no hover */
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* Fundo roxo */
+.selecao-mensagens {
+  background-color: #6a1b9a; /* Roxo */
+  padding: 30px 40px;
+  margin-top: 60px;
+  border-radius: 20px;
+}
+
+/* Bloco branco que engloba tudo */
+.bloco-branco {
+  background: #fff;
+  border-radius: 15px;
+  padding: 40px 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Container interno */
+.container-mensagens {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* Texto */
+.texto-mensagens {
+  flex: 1 1 400px;
+  color: #333;
+}
+
+.texto-mensagens h2 {
+  font-size: 2em;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #ee2fff;
+}
+
+.texto-mensagens p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Imagem + ícone */
+.imagem-mensagens {
+  flex: 1 1 400px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.imagem-mensagens .icone {
+  position: absolute;
+  left: -30px; /* círculo para fora */
+  top: 50%;
+  transform: translateY(-60%);
+  background: #ff00aa;
+  padding: 20px;
+  border-radius: 50%;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.imagem-mensagens .icone img {
+  width: 52px;
+  height: 52px;
+  filter: brightness(0) invert(1); /* deixa o ícone branco */
+}
+
+.imagem-mensagens img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .container-mensagens {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .imagem-mensagens {
+    margin-top: 30px;
+  }
+
+  .imagem-mensagens .icone {
+    left: 50%;
+    top: -40px;
+    transform: translateX(-50%);
+  }
+}
+
+/* Nova seção - Saúde Emocional */
+.saude-emocional {
+  margin-top: 60px;
+  padding: 40px 20px;
+}
+
+.container-saude {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* Coluna esquerda */
+.left {
+  flex: 1;
+  text-align: center;
+}
+
+.left .qr {
+  width: 150px;
+  margin-bottom: 10px;
+}
+
+/* Coluna central */
+.center {
+  flex: center;
+  display: flex;
+  justify-content: center;
+}
+
+.center .phone {
+  max-height: 550px;
+  width: 300%;
+  height: auto;
+  border-radius: 5%;
+}
+
+
+/* Coluna direita */
+.right {
+  flex: 2;
+  background-color: #e9ddf7;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.right h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #2d3a4a;
+}
+
+.stats p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.stats strong {
+  font-size: 22px;
+  color: #6a1b9a;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .container-saude {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .right {
+    text-align: center;
+  }
+}
